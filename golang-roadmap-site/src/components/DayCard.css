@@ -1,0 +1,177 @@
+.day-card {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.day-card:hover {
+  border-color: #00ADD8;
+  box-shadow: 0 4px 12px rgba(0, 173, 216, 0.15);
+  transform: translateY(-2px);
+}
+
+.day-card.completed {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  border-color: #22c55e;
+}
+
+.day-card.review-day {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border-color: #f59e0b;
+}
+
+.day-card.review-day.completed {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  border-color: #10b981;
+}
+
+.day-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.day-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+}
+
+.day-number {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #00ADD8;
+  line-height: 1;
+}
+
+.day-card.completed .day-number {
+  color: #22c55e;
+}
+
+.day-date {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+.day-title {
+  flex: 1;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.complete-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #d1d5db;
+  background: white;
+  cursor: pointer;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.complete-btn:hover {
+  border-color: #00ADD8;
+  transform: scale(1.1);
+}
+
+.complete-btn.completed {
+  background: #22c55e;
+  border-color: #22c55e;
+  color: white;
+}
+
+.day-card-content {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.tasks-section h4,
+.pow-section h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.75rem;
+}
+
+.tasks-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tasks-section li {
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  color: #4b5563;
+}
+
+.tasks-section li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: #00ADD8;
+  font-weight: bold;
+}
+
+.pow-section {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 8px;
+  border-left: 3px solid #00ADD8;
+}
+
+.pow-section p {
+  margin: 0;
+  color: #374151;
+  font-style: italic;
+}
+
+.log-section {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.log-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: #00ADD8;
+  color: white;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .day-card {
+    padding: 1rem;
+  }
+
+  .day-card-header {
+    flex-wrap: wrap;
+  }
+
+  .day-info {
+    min-width: 60px;
+  }
+
+  .day-title {
+    font-size: 1rem;
+  }
+}
+
